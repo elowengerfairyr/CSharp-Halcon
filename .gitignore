@@ -1,0 +1,38 @@
+*.bak
+*.tmp
+*.log
+
+# Visual Studio / MSBuild
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.csproj.dtbcache.json
+*.cache
+*.pdb
+*.ilk
+*.exe
+*.dll
+
+# NuGet
+packages/
+*.nupkg
+
+# HALCON/generated runtime data
+*.hdict
+*.hobj
+*.omc
+output/
+result/
+results/
+temp/
+
+# OS files
+Thumbs.db
+Desktop.ini

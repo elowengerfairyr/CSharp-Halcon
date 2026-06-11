@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "联合编程-demo1", "联合编程-demo1\联合编程-demo1.csproj", "{6A75E51E-40E8-481C-A2CB-6D6560AC04B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "连接相机", "连接相机\连接相机.csproj", "{18E7A17B-3A17-4F93-BA1F-B972E02980D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "车辆识别项目", "车辆识别项目\车辆识别项目.csproj", "{008EAFB3-054C-49A4-9574-641063B25DA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A75E51E-40E8-481C-A2CB-6D6560AC04B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A75E51E-40E8-481C-A2CB-6D6560AC04B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A75E51E-40E8-481C-A2CB-6D6560AC04B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A75E51E-40E8-481C-A2CB-6D6560AC04B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18E7A17B-3A17-4F93-BA1F-B972E02980D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18E7A17B-3A17-4F93-BA1F-B972E02980D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18E7A17B-3A17-4F93-BA1F-B972E02980D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18E7A17B-3A17-4F93-BA1F-B972E02980D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{008EAFB3-054C-49A4-9574-641063B25DA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{008EAFB3-054C-49A4-9574-641063B25DA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{008EAFB3-054C-49A4-9574-641063B25DA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{008EAFB3-054C-49A4-9574-641063B25DA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BFBB3D5-C558-47E9-8F10-5C585D827D72}
+	EndGlobalSection
+EndGlobal
